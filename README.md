@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sriveniyellaboyina/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Sriveniyellaboyina/LeetCode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sriveniyellaboyina/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sriveniyellaboyina/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Greedy
@@ -246,4 +247,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0550-game-play-analysis-iv](https://github.com/Sriveniyellaboyina/LeetCode/tree/master/0550-game-play-analysis-iv) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sriveniyellaboyina/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
